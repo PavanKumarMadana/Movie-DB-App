@@ -1,0 +1,14 @@
+.upcoming-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: #020617;
+  min-height: 100vh;
+}
+
+.upcoming-title {
+  color: white;
+  padding: 20px;
+  font-size: 24px;
+}

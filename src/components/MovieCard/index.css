@@ -1,0 +1,36 @@
+.card {
+  width: 200px;
+  background-color: #1e293b;
+  color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  padding: 10px;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h4 {
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+.card button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #38bdf8;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}

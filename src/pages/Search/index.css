@@ -1,0 +1,16 @@
+.search-container {
+  padding: 20px;
+  background-color: #020617;
+  min-height: 100vh;
+}
+
+.search-title {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
